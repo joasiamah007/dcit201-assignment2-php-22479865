@@ -1,4 +1,5 @@
 <?php
+// Asiamah Joseph Owereko, 22479865, Question1
 
 declare(strict_types=1);
 
